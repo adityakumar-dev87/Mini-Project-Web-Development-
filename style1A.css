@@ -1,0 +1,459 @@
+
+/* =====================================
+   1. GENERAL CSS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+}
+
+
+/* =====================================
+   2. NAVBAR
+===================================== */
+
+#parent1 {
+    background-color: black;
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+#header1 {
+    color: white;
+    font-size: 30px;
+}
+
+#nav1 {
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+#a1, #a2, #a3, #a4, #a5 {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+#nav1 a:hover {
+    color: lightblue;
+}
+
+
+/* =====================================
+   3. SEARCH SECTION
+===================================== */
+
+#parent2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 25px;
+}
+
+#div1 {
+    width: 350px;
+    max-width: 70%;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+#div2 {
+    padding: 12px 20px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   4. HERO SECTION
+===================================== */
+
+#parent3 {
+    background-color: lightblue;
+    max-width: 1100px;
+    min-height: 300px;
+    margin: 30px auto;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+#parent9 {
+    flex: 1;
+}
+
+#div3 {
+    margin-bottom: 20px;
+}
+
+#div4 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+#div5 {
+    color: darkslategray;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#div6 {
+    padding: 12px 25px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#div7 {
+    width: 40%;
+    max-height: 250px;
+    object-fit: contain;
+}
+
+
+/* =====================================
+   5. FILTER SECTION
+===================================== */
+
+#parent4 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px 40px;
+}
+
+#parent4 label {
+    font-weight: bold;
+}
+
+#div8, #div9 {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+
+
+/* =====================================
+   6. CART LINK
+===================================== */
+
+#parent5 {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px 40px;
+}
+
+#div10 {
+    color: darkblue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* =====================================
+   7. PRODUCT SECTION
+===================================== */
+
+#parent6 {
+    margin: 40px;
+}
+
+#header2 {
+    margin-bottom: 25px;
+}
+
+#div11 {
+    color: darkblue;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+#div12 {
+    color: red;
+    margin: 20px 0;
+}
+
+#div13 {
+    color: gray;
+    margin: 20px 0;
+}
+
+
+/* =====================================
+   8. PRODUCT GRID
+===================================== */
+
+#div14 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+
+/* =====================================
+   9. PRODUCT CARD
+===================================== */
+
+.product-card {
+    border: 1px solid lightgray;
+    padding: 18px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: white;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px lightgray;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+.product-card p {
+    color: gray;
+    margin: 10px 0;
+}
+
+.product-card button {
+    background-color: darkblue;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.product-card button:hover {
+    background-color: blue;
+}
+
+
+/* =====================================
+   10. LOAD MORE
+===================================== */
+
+#div15 {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 30px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   11. CART SECTION
+===================================== */
+
+#parent7 {
+    background-color: white;
+    margin: 40px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+#header3 {
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px 0;
+    border-bottom: 1px solid lightgray;
+}
+
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.cart-item h4 {
+    margin-bottom: 10px;
+}
+
+.cart-item p {
+    margin: 5px 0;
+}
+
+.cart-item button {
+    background-color: crimson;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+#div17 {
+    margin: 20px 0;
+}
+
+#div18 {
+    padding: 10px 20px;
+    background-color: darkred;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   12. FOOTER
+===================================== */
+
+#parent8 {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+
+/* =====================================
+   13. TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    #div14 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #parent1 {
+        padding: 20px;
+    }
+
+    #nav1 {
+        gap: 15px;
+    }
+
+    #parent3 {
+        margin: 20px;
+    }
+
+}
+
+
+/* =====================================
+   14. MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    #parent1 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #nav1 {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #nav1 a {
+        font-size: 13px;
+    }
+
+    #parent3 {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    #div4 {
+        font-size: 27px;
+    }
+
+    #div7 {
+        width: 100%;
+        max-height: 180px;
+    }
+
+    #parent4 {
+        margin: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    #parent5 {
+        margin: 20px;
+    }
+
+    #parent6 {
+        margin: 20px;
+    }
+
+    #div14 {
+        grid-template-columns: 1fr;
+    }
+
+    #div1 {
+        width: 220px;
+    }
+
+    #parent7 {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    .cart-item {
+        gap: 12px;
+    }
+
+    .cart-item img {
+        width: 75px;
+        height: 75px;
+    }
+
+}
